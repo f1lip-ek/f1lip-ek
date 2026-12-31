@@ -40,7 +40,7 @@
 <p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /></p>
 
 ## 🔗 Connect with Me
-<p align="center"><a href="https://linkedin.com/in/filip-zitek" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="48" height="48" style="margin: 0 8px;"/></a> <a href="mailto:filipzitek@seznam.cz" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="48" height="48" style="margin: 0 8px;"/></a> <a href="https://f1lip-ek.github.io/osobni-stranka" target="_blank"><img src="./globe.svg" alt="Osobní stránka" width="48" height="48" style="margin: 0 8px;" /></a></p>
+<p align="center"><a href="https://linkedin.com/in/filip-zitek" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="48" height="48" style="margin: 0 8px;"/></a> <a href="mailto:filipzitek@seznam.cz" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="48" height="48" style="margin: 0 8px;"/></a> <a href="https://f1lip-ek.github.io" target="_blank"><img src="./globe.svg" alt="Osobní stránka" width="48" height="48" style="margin: 0 8px;" /></a></p>
 
 
 
